@@ -1,0 +1,11 @@
+build/
+cmake-build-*/
+.DS_Store
+.vscode/
+*.gcda
+*.gcno
+*.gcov
+coverage*.html
+coverage*.css
+coverage*.js
+

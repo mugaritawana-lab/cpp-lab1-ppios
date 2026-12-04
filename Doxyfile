@@ -1,0 +1,9 @@
+PROJECT_NAME           = "Lab 1 - OOP Fundamentals"
+OUTPUT_DIRECTORY       = docs
+INPUT                  = fifteen_puzzle/include post_machine/include fifteen_puzzle/src post_machine/src
+RECURSIVE              = YES
+FILE_PATTERNS          = *.h *.cpp
+EXTRACT_ALL            = YES
+GENERATE_HTML          = YES
+GENERATE_LATEX         = NO
+QUIET                  = YES
