@@ -6,13 +6,7 @@
 #include <random>
 #include <string>
 
-/**
- * @brief Models a solvable 4x4 sliding-tile (15 Puzzle) game.
- *
- * The blank cell is represented by 0. Cells are stored in row-major order.
- * The class owns only a fixed-size array, so normal value semantics provide
- * safe copying and resource management.
- */
+
 class FifteenPuzzle {
 public:
     static constexpr int Side = 4;
