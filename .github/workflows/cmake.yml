@@ -1,44 +1,25 @@
-﻿# C++ Programming Labs
+﻿
+name: C++ Build and Tests
 
-This repository contains C++ laboratory assignments.
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
 
-## Lab 1
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
 
-Lab 1 contains two C++ console applications:
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
 
-### 1. Fifteen Puzzle
-A console-based sliding puzzle game.
+      - name: Configure CMake
+        run: cmake -S lab1 -B build
 
-Features:
-- Display the puzzle board
-- Move tiles using W, A, S, D
-- Restart with a random game
-- Check whether the puzzle is solved
+      - name: Build projects
+        run: cmake --build build --parallel
 
-### 2. Post Machine
-A simulation of a Post Machine.
-
-Features:
-- Load a program from a file
-- Execute one instruction
-- Execute the entire program
-- Display the machine state
-
-## Technologies
-
-- C++
-- CMake
-- GoogleTest
-- Doxygen
-- GitHub Actions
-
-## Build
-
-From the repository root:
-
-```bash
-cmake -S lab1 -B build
-cmake --build build
-
-
-
+      - name: Run unit tests
+        run: ctest --test-dir build --output-on-failure
