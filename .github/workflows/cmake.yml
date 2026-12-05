@@ -1,0 +1,44 @@
+﻿# C++ Programming Labs
+
+This repository contains C++ laboratory assignments.
+
+## Lab 1
+
+Lab 1 contains two C++ console applications:
+
+### 1. Fifteen Puzzle
+A console-based sliding puzzle game.
+
+Features:
+- Display the puzzle board
+- Move tiles using W, A, S, D
+- Restart with a random game
+- Check whether the puzzle is solved
+
+### 2. Post Machine
+A simulation of a Post Machine.
+
+Features:
+- Load a program from a file
+- Execute one instruction
+- Execute the entire program
+- Display the machine state
+
+## Technologies
+
+- C++
+- CMake
+- GoogleTest
+- Doxygen
+- GitHub Actions
+
+## Build
+
+From the repository root:
+
+```bash
+cmake -S lab1 -B build
+cmake --build build
+
+
+
